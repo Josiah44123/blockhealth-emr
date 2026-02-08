@@ -1,0 +1,5 @@
+{
+  "name": "BlockHealth EMR",
+  "description": "A blockchain-secured Electronic Medical Record system demonstrating role-based privacy and immutable audit trails for university clinics.",
+  "requestFramePermissions": []
+}
